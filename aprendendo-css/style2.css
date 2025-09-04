@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    text-transform: capitalize;
+    gap: 50px;
+}
+
+a {
+    display: inline-block;
+    width: 25%;
+    text-decoration: none;
+    border: 1px solid rgb(255, 0, 0);
+    transition: 150ms;
+}
+
+a:hover {
+    color: greenyellow;
+    border: 1px black solid;
+}
+
+p {
+    display: flex;
+    border: 1px solid;
+    height: 200px;
+    border-radius: 30px;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.507) 10px 10px 10px 10px;
+
+    justify-content: center;
+    align-items: center;
+    /* o quarto valor altera a espessura sem mudar o posicionamento*/
+}
+
+.conteudo {
+    display: flex;
+    text-align: justify;
+
+    gap: 200px;
+    padding: 25px;
+}

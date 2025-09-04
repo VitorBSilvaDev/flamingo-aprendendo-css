@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    text-transform: capitalize;
+    gap: 50px;
+}
+
+p {
+    border: 1px solid;
+    border-radius: 30px;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.507) 10px 10px 10px 10px;
+    /* o quarto valor altera a espessura sem mudar o posicionamento*/
+}
+
+.conteudo {
+    display: flex;
+    text-align: justify;
+    justify-content: center;
+    gap: 200px;
+    padding: 25px;
+}
